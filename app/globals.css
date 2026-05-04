@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #fafaf9;
+  color: #1c1917;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #846358 0%, #43302b 100%);
+}
+
+.video-card-hover {
+  transition: all 0.3s ease;
+}
+
+.video-card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
